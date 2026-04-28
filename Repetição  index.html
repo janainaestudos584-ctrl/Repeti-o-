@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<title>Lista Repetições</title>
+</head>
+<body>
+
+<script>
+
+// 1. Contagem regressiva
+for (let i = 10; i >= 0; i--) {
+  alert(i);
+}
+alert("DECOLAGEM!");
+
+// 2. Tabuada
+let num = Number(prompt("2) Digite um número:"));
+for (let i = 1; i <= 10; i++) {
+  alert(num + " x " + i + " = " + (num * i));
+}
+
+// 3. Soma dos números
+let n = Number(prompt("3) Digite um número:"));
+let soma = 0;
+
+for (let i = 1; i <= n; i++) {
+  soma += i;
+}
+alert("Soma: " + soma);
+
+// 4. Somente pares
+for (let i = 1; i <= 50; i++) {
+  if (i % 2 === 0) {
+    alert(i);
+  }
+}
+
+// 5. Validação de senha
+let senha = prompt("5) Crie uma senha:");
+let tentativa;
+
+do {
+  tentativa = prompt("Digite a senha:");
+  if (tentativa !== senha) {
+    alert("Senha incorreta, tente novamente");
+  }
+} while (tentativa !== senha);
+
+alert("Acesso concedido");
+
+// 6. Fatorial
+let fat = Number(prompt("6) Digite um número:"));
+let resultado = 1;
+
+for (let i = fat; i >= 1; i--) {
+  resultado *= i;
+}
+alert("Fatorial: " + resultado);
+
+// 7. Fibonacci
+let a = 0, b = 1;
+
+alert("7) Fibonacci:");
+alert(a);
+alert(b);
+
+for (let i = 3; i <= 10; i++) {
+  let prox = a + b;
+  alert(prox);
+  a = b;
+  b = prox;
+}
+
+// 8. Caixa registradora
+let total = 0;
+let preco;
+
+do {
+  preco = Number(prompt("8) Digite o preço (0 para sair):"));
+  total += preco;
+} while (preco !== 0);
+
+alert("Total da compra: " + total);
+
+// 9. Maior e menor idade
+let maior = 0;
+let menor = 999;
+
+for (let i = 1; i <= 5; i++) {
+  let idade = Number(prompt("9) Digite uma idade:"));
+
+  if (idade > maior) {
+    maior = idade;
+  }
+  if (idade < menor) {
+    menor = idade;
+  }
+}
+
+alert("Maior idade: " + maior + "\nMenor idade: " + menor);
+
+// 10. Jogo de adivinhação
+let numero = Math.floor(Math.random() * 10) + 1;
+let palpite;
+let tentativas = 0;
+
+do {
+  palpite = Number(prompt("10) Adivinhe o número (1 a 10):"));
+  tentativas++;
+
+  if (palpite !== numero) {
+    alert("Errou! Tente novamente");
+  }
+
+} while (palpite !== numero);
+
+alert("Parabéns! Você acertou em " + tentativas + " tentativas");
+
+</script>
+
+</body>
+</html>
